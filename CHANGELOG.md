@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- November dependency pass: Vite 8.4, Puppeteer 25.19, Prettier 3.10.1,
+  sharp 0.35.6, ws 8.23.1, hls.js 1.7.4, pbf 5.2.1, @jtarrio/signals
+  0.10.3; server crates grib 0.21, uuid 1.29 and fresh patch releases.
+  Cesium 1.147 and satellite.js 7.2 are still held back for the same
+  reasons as below.
 - Second dependency pass: Vite 8.3.5, Puppeteer 25.15, @jtarrio/signals
   0.10.2 and webrtlsdr 3.0.7; server crates base64 0.23, grib 0.20,
   icu_collator 2.4, parking_lot 0.13, tokio 1.54 and fresh patch releases;
